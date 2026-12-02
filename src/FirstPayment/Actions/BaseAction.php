@@ -30,7 +30,7 @@ abstract class BaseAction
     /** @var int */
     protected $roundingMode = Money::ROUND_HALF_UP;
 
-    protected ?Orderable $orderable;
+    protected ?Orderable $orderable = null;
 
     /**
      * Rebuild the Action from a payload.

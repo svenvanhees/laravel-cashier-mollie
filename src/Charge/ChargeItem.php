@@ -15,7 +15,7 @@ class ChargeItem
 {
     protected Model $owner;
 
-    protected ?Orderable $orderable;
+    protected ?Orderable $orderable = null;
 
     protected Money $unitPrice;
 

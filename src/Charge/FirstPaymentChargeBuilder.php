@@ -10,7 +10,7 @@ use Laravel\Cashier\Http\RedirectToCheckoutResponse;
 
 class FirstPaymentChargeBuilder implements Contract
 {
-    protected ?Orderable $orderable;
+    protected ?Orderable $orderable = null;
 
     protected Model $owner;
 

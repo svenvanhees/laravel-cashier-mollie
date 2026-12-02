@@ -33,6 +33,8 @@ class AddBalanceTest extends BaseTestCase
             'taxPercentage' => 0,
             'description' => 'Adding some test balance',
             'quantity' => 1,
+            'orderable_id' => null,
+            'orderable_type' => null,
         ], $payload);
     }
 

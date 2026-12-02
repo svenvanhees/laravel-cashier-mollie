@@ -8,7 +8,7 @@ use Money\Money;
 
 class ChargeItemBuilder
 {
-    protected ?Orderable $orderable;
+    protected ?Orderable $orderable = null;
 
     protected Model $owner;
 
